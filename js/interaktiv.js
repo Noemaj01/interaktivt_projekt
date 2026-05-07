@@ -51,6 +51,8 @@ const nextStage = (e) => {
             btnsText = ["Opret konto", "Log ind"]; //hvor du ender 
             break;
 
+
+           
             //Det dårlige kodeord
             case "1234":
             h2Text = "Hov :(";
@@ -79,19 +81,33 @@ const nextStage = (e) => {
             btnsText = ["Prøv igen"]; 
             break;
 
-            //Den dårlige slutning 1
+            //Dårlige slutning 1
             case "Spring over":
             h2Text = "Hovsa :(";
             pText = "Der er gået 6 måneder og du modtager en mail RNE. Du informere om et større leak af data hvilket inkludere flere hunrede brugeres mails samt kodeord. Du skynder dig ind for at ændre dit kodeord men skaden er sket. Selvom dit kodeord var stærkt så var der ikke et ekstra lag beskyttelse. Din konto, samt dine data er gået tabt.";
             btnsText = ["Prøv igen"];
             break;
 
-
+            //Den falske mail
             case "Tilføj ikke ekstra beskyttelse":
-            h2Text = "";
-            pText = "Du har fået en mail fra Kurt-Admin@yahoo-inc.com ";
+            h2Text = "WOOOOO!!!";
+            pText = "Du har fået en mail fra Kurt-Admin@yahoo-inc.com. Han skriver, at RNE har udvalgt dig til vinder af deres årlige konkurrence! Du har vundet en sprit ny macbook. Alt der kreves fra din side af er, at du klikker på et vedhæftet link, hvor du skal udfylde en formular med din adresse og e-mail";
             btnsText = ["Klik på linket", "Ignorer mailen"];
-            reak;
+            break;
+
+            //Dårlig slutning 2
+            case "Klik på linket":
+            h2Text = "ÆV :/";
+            pText = "Du modtog aldrig en ny macbook og din pc er de sidste par dage bleven ret langsom. Det er også gået op for dig at selvom mailen påstod at være fra RNE, så sluttede mailadressen med yahoo-inc.com. Du er bleven inficeret med ad-ware og nu ligger dine personlige data i hænderne på en fremmed";
+            btnsText = ["Prøv igen"];
+            break;
+
+            //God slutning 2
+            case "Ignorer mailen":
+            h2Text = "Det var tæt på";
+            pText = "På forsiden af RNE's officielle hjemmeside kan du et par dage senere læse, at der er falske mails i omløb. En eller flere individer har udgivet sig for, at være fra RNE og påstod medlemmer havde vundet en gratis macbook. Du ånder lettet op og er glad for, at du ikke faldt for den falske mail";
+            btnsText = ["Prøv igen"];
+            break;
         
 
         default: console.log("Error"); 
