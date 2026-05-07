@@ -1,7 +1,10 @@
 $padding: 1rem;
 $btnmargin: 0.5rem;
-$btnpadding: 0.5rem;
-$btnborder: 8px;
+$btnpadding: 1rem;
+$btnborder: 1rem;
+$btnfontsize: 20px;
+$fontsize: 20px;
+$headersize: 26px;
 $primc: #ffffff;
 $seconc: #38808A;
 $tertic: #bf1670;
@@ -20,16 +23,21 @@ $tertic: #bf1670;
 
     h2{
         color: $primc;
+        font-size: $headersize;
     }
 
     p{
         color: $primc;
+        font-size: $fontsize;
     }
 
     .btn{ 
         background-color: $tertic;
         color: $primc; 
         margin: $btnmargin;
+        padding: $btnpadding;
+        border-radius: $btnborder;
+        font-size: $btnfontsize;
     }
 
     .btn2{ 
@@ -37,24 +45,12 @@ $tertic: #bf1670;
         color: $primc;
         margin: $btnmargin;
         padding: $btnpadding;
+        border-radius: $btnborder;
+        font-size: $btnfontsize;
     }
 }
 
-.btn2{
-    background-color: $tertic;
-    color: $primc;
-    margin: $btnmargin;
-    padding: $btnpadding;
-    border-radius: $btnborder;
-}
 
-.btn2{
-    background-color: $tertic;
-    color: $primc;
-    margin: $btnmargin;
-    padding: $btnpadding;
-    border-radius: $btnborder;
-}
 
 
 

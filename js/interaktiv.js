@@ -44,14 +44,19 @@ const nextStage = (e) => {
             btnsText = ["1234", "Ghj@llG_64K81", "Dr@gon_king"];
             break;
 
+            case "Log ind":
+            h2Text = "Hmmm";
+            pText = "Du har ikke en konto på dette fora endu.";
+            btnsText = ["Prøv igen"]; 
+            break;
+           
+
             //tilbage til start hvis man har været ét scenarie i gennem
             case "Prøv igen": //hvor du er
             h2Text = "Region-Nordjylland-Elevfora";
             pText = "Velkommen til det største uddannalsescomminity i det nordlige Jylland.";
             btnsText = ["Opret konto", "Log ind"]; //hvor du ender 
             break;
-
-
            
             //Det dårlige kodeord
             case "1234":
