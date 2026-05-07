@@ -1,0 +1,39 @@
+$padding: 1rem;
+$btnmargin: 0.4rem;
+$primc: #ffffff;
+$seconc: #38808A;
+$tertic: #bf1670;
+
+.stage{
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: $seconc;
+    padding: $padding;
+    // display: none;
+    display: none;
+
+    &.active{
+        display: block;
+    }
+
+    h2{
+        color: $primc;
+    }
+
+    p{
+        color: $primc;
+    }
+
+    .btn{ 
+        background-color: $tertic;
+        color: $primc; 
+        margin: $btnmargin;
+    }
+
+    .btn2{ 
+        background-color: $tertic;
+        color: $primc;
+        margin: $btnmargin;
+    }
+}
+
