@@ -1,27 +1,29 @@
 $padding: 1rem;
+$topmargin: 100px;
 $btnmargin: 0.5rem;
 $btnpadding: 1rem;
 $btnborder: 1rem;
-$btnfontsize: 20px;
+$btnfontsize: 18px;
 $fontsize: 20px;
-$headersize: 26px;
+$headersize: 24px;
 $primc: #ffffff;
 $seconc: #38808A;
 $tertic: #bf1670;
 
 .stage{
-    max-width: 800px;
+    max-width: 100%;
     margin: 0 auto;
     background-color: $seconc;
     padding: $padding;
     // display: none;
     display: none;
+    margin-top: 100px;
 
     &.active{
         display: block;
     }
 
-    h2{
+    h1{
         color: $primc;
         font-size: $headersize;
     }
@@ -50,6 +52,9 @@ $tertic: #bf1670;
     }
 }
 
+.h1{
+    color: $primc;
+}
 
 
 

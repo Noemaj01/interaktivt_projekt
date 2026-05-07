@@ -13,12 +13,12 @@ const buildStage = (h2Text, pText, btnsText, imagePath, fa) => {
     const section = document.createElement("section");
     section.classList.add("stage");
     section.classList.add("active");
-    const h2 = document.createElement("h2");
-    h2.textContent = h2Text;
+    const h1 = document.createElement("h1");
+    h1.textContent = h2Text;
 
     const p = document.createElement("p");
     p.textContent = pText;
-    section.append(h2);
+    section.append(h1);
     section.append(p);
     if(btnsText != undefined) {
         btnsText.forEach(text => {

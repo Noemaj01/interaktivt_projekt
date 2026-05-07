@@ -1,16 +1,17 @@
 .stage {
-  max-width: 800px;
+  max-width: 100%;
   margin: 0 auto;
   background-color: #38808A;
   padding: 1rem;
   display: none;
+  margin-top: 100px;
 }
 .stage.active {
   display: block;
 }
-.stage h2 {
+.stage h1 {
   color: #ffffff;
-  font-size: 26px;
+  font-size: 24px;
 }
 .stage p {
   color: #ffffff;
@@ -22,7 +23,7 @@
   margin: 0.5rem;
   padding: 1rem;
   border-radius: 1rem;
-  font-size: 20px;
+  font-size: 18px;
 }
 .stage .btn2 {
   background-color: #bf1670;
@@ -30,5 +31,5 @@
   margin: 0.5rem;
   padding: 1rem;
   border-radius: 1rem;
-  font-size: 20px;
+  font-size: 18px;
 }/*# sourceMappingURL=style.css.map */
