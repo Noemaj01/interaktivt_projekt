@@ -39,58 +39,60 @@ const nextStage = (e) => {
     switch(e.target.textContent) {
             case "Opret konto": 
             console.log("start button was clicked");
-            //stages[0].classList.remove("active");
-            //stages[1].classList.add("active");
-            h2Text = "Opret kodeord";
+            h2Text = "Opret konto";
             pText = "For at oprette en konto skal du have et stærkt kodeord";
-            btnsText = ["1234", "Ghj@llG_64K81", "Dragon_king42"];
-
+            btnsText = ["1234", "Ghj@llG_64K81", "Dr@gon_king"];
             break;
+
+            //tilbage til start hvis man har været ét scenarie i gennem
+            case "Prøv igen": //hvor du er
+            h2Text = "Region-Nordjylland-Elevfora";
+            pText = "Velkommen til det største uddannalsescomminity i det nordlige Jylland.";
+            btnsText = ["Opret konto", "Log ind"]; //hvor du ender 
+            break;
+
+            //Det dårlige kodeord
             case "1234":
+            h2Text = "Hov :(";
+            pText = "Der er gået 3 dage og du forsøger at logge på din konto. Du får en fejlmelding om at kodeordet er forkert. Nogen har gættet dit kodeord, åbnet din konto og har nu lukket dig ude.";
+            btnsText = ["Prøv igen"];
+            break;
 
+            //Det ok kodeord
+            case "Dr@gon_king":
+            h2Text = "Vil du tilføje 2-trins-bekræftelse?";
+            pText = "Vi anbefalder du tilføjer et ekstra lag beskyttelse til din konto. Med 2-trins-bekræftelse får du en SMS hver gang nogen forsøger at logge på din konto";
+            btnsText = ["Tilføj 2-trins-bekræftelse", "Tilføj ikke ekstra beskyttelse"];
+            break;
+
+            //Det stærke kodeord
+            case "Ghj@llG_64K81":
+            h2Text = "Vil du tilføje 2-trins-bekræftelse?";
+            pText = "Vi anbefalder du tilføjer et ekstra lag beskyttelse til din konto. Med 2-trins-bekræftelse får du en SMS hver gang nogen forsøger at logge på din konto";
+            btnsText = ["Tilføj 2-trins-bekræftelse", "Spring over"];
+            break;
+
+            //Den gode slutning
+            case "Tilføj 2-trins-bekræftelse":
+            h2Text = "Du var godt sikret!"; 
+            pText = "2 dage efter du opretter din konto får du en SMS. Der er nogen som forsøgte at logge på din konto. Heldigvis valgte du et stærkt kodeord og du havde et ekstra lag af beskyttelse. Din konto og dine data er i sikkerhed :)";
+            btnsText = ["Prøv igen"]; 
+            break;
+
+            //Den dårlige slutning 1
+            case "Spring over":
+            h2Text = "Hovsa :(";
+            pText = "Der er gået 6 måneder og du modtager en mail RNE. Du informere om et større leak af data hvilket inkludere flere hunrede brugeres mails samt kodeord. Du skynder dig ind for at ændre dit kodeord men skaden er sket. Selvom dit kodeord var stærkt så var der ikke et ekstra lag beskyttelse. Din konto, samt dine data er gået tabt.";
+            btnsText = ["Prøv igen"];
+            break;
+
+
+            case "Tilføj ikke ekstra beskyttelse":
             h2Text = "";
-            pText = "Lorem Ipsum";
-            btnsText = ["well done"];
-
-            break;
-            case "well done":
-           
-            h2Text = "well done";
-            pText = "Lorem Ipsum";
-            btnsText = ["prøv igen"];
-
-            break;
-
-            case "option 2":
-       
-            h2Text = "option 2";
-            pText = "Lorem Ipsum";
-            btnsText = ["naah"];
-
-            case "option 3":
-            
-            h2Text = "option 3"; //hvor du er
-            pText = "Lorem Ipsum";
-            btnsText = ["naah"]; //hvor du ender 
-            break;
-
-            case "naah":
-             h2Text = "naah";
-            pText = "Lorem Ipsum";
-            btnsText = ["prøv igen"];
-            
-            break;
-
-            case "well done":
-             h2Text = "well done";
-            pText = "Lorem Ipsum";
-            btnsText = ["prøv igen"];
+            pText = "Du har fået en mail fra Kurt-Admin@yahoo-inc.com ";
+            btnsText = ["Klik på linket", "Ignorer mailen"];
             reak;
-            
-            case "prøv igen":
-             h2Text = "branching scenario";
-            pText = "Lorem Ipsum";
-            btnsText = ["start"];
+        
 
         default: console.log("Error"); 
     }

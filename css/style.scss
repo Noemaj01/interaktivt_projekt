@@ -1,5 +1,7 @@
 $padding: 1rem;
-$btnmargin: 0.4rem;
+$btnmargin: 0.5rem;
+$btnpadding: 0.5rem;
+$btnborder: 8px;
 $primc: #ffffff;
 $seconc: #38808A;
 $tertic: #bf1670;
@@ -34,6 +36,25 @@ $tertic: #bf1670;
         background-color: $tertic;
         color: $primc;
         margin: $btnmargin;
+        padding: $btnpadding;
     }
 }
+
+.btn2{
+    background-color: $tertic;
+    color: $primc;
+    margin: $btnmargin;
+    padding: $btnpadding;
+    border-radius: $btnborder;
+}
+
+.btn2{
+    background-color: $tertic;
+    color: $primc;
+    margin: $btnmargin;
+    padding: $btnpadding;
+    border-radius: $btnborder;
+}
+
+
 

@@ -1,5 +1,21 @@
+.screen-reader-text {
+  position: absolute;
+  left: -9999px;
+  z-index: 999;
+  padding: 1em;
+  background-color: black;
+  color: white;
+  opacity: 0;
+}
+
+.screen-reader-text:focus {
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 1;
+}
+
 .stage {
-  max-width: 900px;
+  max-width: 800px;
   margin: 0 auto;
   background-color: #38808A;
   padding: 1rem;
@@ -14,14 +30,19 @@
 .stage p {
   color: #ffffff;
 }
-.stage .btn {
+
+.btn{
   background-color: #bf1670;
   color: #ffffff;
- 
-}/*# sourceMappingURL=style.css.map */
-
-.stage .btn2 {
-    background-color: #bf1670;
-  color: #ffffff;
-
+  margin: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 8px;
 }
+
+.btn2{
+  background-color: #bf1670;
+  color: #ffffff;
+  margin: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+}/*# sourceMappingURL=style.css.map */
